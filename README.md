@@ -20,6 +20,25 @@ A RESTful API service for collaborative project management — built with **Expr
 
 ---
 
+## Development Status
+
+> This reflects current implementation progress against the full PRD scope. Updated as features ship.
+
+**✅ Done**
+- Express app setup (CORS, body parsing, static file serving)
+- `ApiResponse` / `ApiError` utility classes for standardized responses
+- Project folder structure (`controllers/`, `routes/`, `models/`, `middlewares/`, `validators/`, `db/`)
+
+**🔲 Planned**
+- User registration, login, email verification
+- JWT auth + refresh token flow
+- Password change / forgot / reset
+- Role-based access control (Admin, Project Admin, Member)
+- Project CRUD + member management
+- Task & subtask CRUD, status tracking, file attachments
+- Project notes CRUD
+- Health check endpoint
+
 ## Overview
 
 Project Camp Backend enables teams to:
